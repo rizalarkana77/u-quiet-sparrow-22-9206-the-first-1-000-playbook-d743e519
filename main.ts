@@ -6,7 +6,8 @@
 // upfront. Four clients in seven days is the whole target: outreach
 // volume (100 businesses), a live demo on their own number, and a
 // payment link before any custom work. Costs stay under $50: a domain
-// and email plus API credits; no ads, no inventory, no course.
+// and email plus API credits; no ads, no inventory, no course. The
+// first week is free so the only decision is the $250 setup fee.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -21,8 +22,8 @@ const plan = [
   "Offer: $250 setup paid upfront by payment link, first week free,",
   "cancel anytime; deliver within 48 hours from the template.",
   "Four yeses = $1,000 landed by card the same day they sign.",
-  "Days 6-7: onboard, screenshot the first rescued booking, and ask",
-  "each client for one referral and a $99/month plan after week one.",
+  "Days 6-7: onboard each client, screenshot the first rescued",
+  "booking, and ask for one referral plus a $99/month plan after week one.",
 ].join(" ");
 
 const length = [...plan].length;
