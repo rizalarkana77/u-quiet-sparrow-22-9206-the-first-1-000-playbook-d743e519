@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The First $1,000 Playbook: sell missed-call rescue to local trades.
 const lines: string[] = [
   "Sell missed-call rescue to plumbers, HVAC firms and roofers:",
   "when they miss a call, your AI agent texts back in 30",
